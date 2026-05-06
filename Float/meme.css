@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("Windows XP Bliss SpongeBob Wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.meme {
+    width: 800px;
+    margin: 30px auto;
+    background-color: rgba(255, 255, 255, 0.3); /* Warna putih dengan transparansi 30% */
+    backdrop-filter: blur(10px); /* Memberikan efek blur pada elemen di belakangnya */
+    padding: 25px;
+    overflow: auto;
+    border-radius: 10px;
+}
+img {
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+.gambar {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    border-radius: 10px;
+}
